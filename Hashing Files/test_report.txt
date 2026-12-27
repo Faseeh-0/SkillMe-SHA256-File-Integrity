@@ -1,0 +1,26 @@
+SHA-256 FILE INTEGRITY CHECKER
+TEST REPORT
+
+Test 1: Calculate File Hash
+Expected: Display a 64-character SHA-256 hash.
+Status: PASS
+
+Test 2: Compare Identical Files
+Expected: Display identical contents.
+Status: PASS
+
+Test 3: Compare Modified Files
+Expected: Display different contents.
+Status: PASS
+
+Test 4: Avalanche Effect
+Expected: Different hashes for slightly different inputs.
+Status: PASS
+
+Test 5: Invalid File Path
+Expected: Display file not found error.
+Status: PASS
+
+Test 6: Exit Program
+Expected: Program exits successfully.
+Status: PASS
